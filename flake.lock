@@ -330,11 +330,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1769212616,
-        "narHash": "sha256-0ddBtAOipWkPAzWgEFpkO/EPm9ZIykJhgvR9ilm1DiM=",
+        "lastModified": 1797007212,
+        "narHash": "sha256-obUsKjzvntXYMR+FYcj6qaXVQWEnoQNatFB51SNgt6Q=",
         "owner": "codingismy11to7",
         "repo": "fleetdm-nix",
-        "rev": "1b9204e49c73a1095326765e1b96e05dfa619a39",
+        "rev": "94033d9ee362a9b35acd89952ad88c5737afe6e2",
         "type": "github"
       },
       "original": {
