@@ -28,7 +28,9 @@ let
   ];
 
   unstablePackages = with pkgs.unstable; [
+    chromium # executable for chrome-devtools-mcp
     fzf
+    obscura # headless/mcp browser
     yt-dlp
   ];
 
