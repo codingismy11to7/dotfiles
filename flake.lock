@@ -1030,6 +1030,26 @@
         "type": "github"
       }
     },
+    "plexamp": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1798239679,
+        "narHash": "sha256-O4h4E/0TuuOh9DIzcByKFe6oi+6ERBQNcdzLxtwUaY8=",
+        "owner": "codingismy11to7",
+        "repo": "plexamp-nix",
+        "rev": "1883c6f307e068fa3cb1ac4141d05bbf8f958b3d",
+        "type": "github"
+      },
+      "original": {
+        "owner": "codingismy11to7",
+        "repo": "plexamp-nix",
+        "type": "github"
+      }
+    },
     "pre-commit-hooks": {
       "inputs": {
         "flake-compat": "flake-compat",
@@ -1069,6 +1089,7 @@
         "nixpkgs-unstable": "nixpkgs-unstable",
         "nvim": "nvim",
         "omarchy": "omarchy",
+        "plexamp": "plexamp",
         "secrets": "secrets",
         "sentinelone": "sentinelone",
         "stylix": "stylix",
