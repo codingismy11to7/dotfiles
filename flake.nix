@@ -96,7 +96,7 @@
     };
 
     hyprland = {
-      url = "github:hyprwm/Hyprland/v0.55.4";
+      url = "github:hyprwm/Hyprland/v0.57.2";
       inputs.systems.follows = "systems";
     };
   };
