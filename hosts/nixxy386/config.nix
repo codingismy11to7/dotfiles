@@ -39,6 +39,16 @@
         # binds Lid Switch to omarchy-hyprland-monitor-internal), so the custom
         # bindl entries were dropped in the hyprland-lua migration.
         webapps.figma.enable = true;
+        windowsVm = {
+          enable = true;
+          memory = 8;
+          cores = 4;
+          gpu = true;
+          stopOnDisconnect = false;
+          username = "steven";
+          timeZone = "Eastern Standard Time";
+          apps = [ "chrisant996.Clink" ];
+        };
       };
     };
 

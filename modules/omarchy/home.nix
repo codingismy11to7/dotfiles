@@ -98,6 +98,10 @@ in
     "x-scheme-handler/unknown" = browserDesktopFile;
   };
 
+  # Plexamp replaces this link with its own file whenever it starts, and Home Manager stops the switch if a
+  # backup from last time is still there
+  xdg.configFile."mimeapps.list" = mkIf (!headless) { force = true; };
+
   omarchy = {
     git = {
       userName = mkDefault cfg.personal.fullName;

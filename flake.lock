@@ -1013,11 +1013,11 @@
         "walker": "walker"
       },
       "locked": {
-        "lastModified": 1798129262,
-        "narHash": "sha256-G2CK7bZflYvkuVW2n6wtQrVil/SQV0V3zldgbz3zVYk=",
+        "lastModified": 1798322913,
+        "narHash": "sha256-s7IFLEm+khEhRJsCEJdHdnBhOtUocRcgLDkRqwuHcq8=",
         "owner": "codingismy11to7",
         "repo": "omarchy",
-        "rev": "ee39508cbfc5d9406fd5da886af10843a975feef",
+        "rev": "f62bb3abe54b397bee7582e8243552705ac7bc0f",
         "type": "github"
       },
       "original": {
